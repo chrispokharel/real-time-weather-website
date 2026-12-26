@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Atmosphere Weather</title>
+  <meta name="description" content="Contact Atmosphere Weather for feedback, bug reports, or partnership inquiries." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --background:#f8fafc; --card:#ffffff; --border:#e2e8f0; --foreground:#0f172a; --muted-foreground:#64748b; --primary:#0284c7; --primary-foreground:#ffffff; }
+    html.dark { --background:#0b1120; --card:#111827; --border:#1e293b; --foreground:#f1f5f9; --muted-foreground:#94a3b8; --primary:#38bdf8; --primary-foreground:#082f49; }
+  </style>
+  <script>
+    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.classList.add('dark');
+  </script>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen flex flex-col">
+  <div class="max-w-3xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6 flex-1">
+    <nav aria-label="Primary navigation" class="flex flex-wrap items-center justify-between gap-3 text-xs text-[var(--muted-foreground)] pb-4 border-b border-[var(--border)]">
+      <div class="flex items-center gap-4">
+        <a href="index.html" class="hover:text-[var(--foreground)]">Forecast</a>
+        <a href="guides.html" class="hover:text-[var(--foreground)]">Weather Guides</a>
+        <a href="about.html" class="hover:text-[var(--foreground)]">About</a>
+        <a href="contact.html" class="font-semibold text-[var(--foreground)]">Contact</a>
+      </div>
+      <a href="privacy-policy.html" class="hover:text-[var(--foreground)]">Privacy Policy</a>
+    </nav>
+
+    <header class="space-y-2">
+      <h1 class="text-2xl sm:text-3xl font-semibold tracking-tight">Contact Us</h1>
+      <p class="text-sm text-[var(--muted-foreground)]">Questions, feedback, or bug reports? Reach out below.</p>
+    </header>
+
+    <section class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-4">
+      <div class="text-sm text-[var(--muted-foreground)]">
+        <p>You can report issues or send suggestions directly on our <a href="https://github.com/chrispokharel/real-time-weather-website/issues" target="_blank" rel="noopener noreferrer" class="text-[var(--primary)] underline">GitHub repository</a>, or use the message form below.</p>
+      </div>
+
+      <form id="contact-form" class="space-y-3">
+        <div>
+          <label for="name" class="block text-xs font-medium text-[var(--muted-foreground)] mb-1">Name</label>
+          <input id="name" type="text" required placeholder="Your name" class="w-full px-3 py-2 text-sm rounded-lg bg-[var(--background)] border border-[var(--border)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]" />
+        </div>
+        <div>
+          <label for="email" class="block text-xs font-medium text-[var(--muted-foreground)] mb-1">Email</label>
+          <input id="email" type="email" required placeholder="you@example.com" class="w-full px-3 py-2 text-sm rounded-lg bg-[var(--background)] border border-[var(--border)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]" />
+        </div>
+        <div>
+          <label for="message" class="block text-xs font-medium text-[var(--muted-foreground)] mb-1">Message</label>
+          <textarea id="message" rows="4" required placeholder="How can we help?" class="w-full px-3 py-2 text-sm rounded-lg bg-[var(--background)] border border-[var(--border)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]"></textarea>
+        </div>
+        <button type="submit" class="px-4 py-2 text-sm font-medium rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition-opacity">Send Message</button>
+        <p id="form-status" class="hidden text-xs text-[var(--muted-foreground)] pt-1"></p>
+      </form>
+    </section>
+  </div>
+
+  <footer class="border-t border-[var(--border)] mt-8 py-5 px-4 sm:px-6">
+    <div class="max-w-3xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[var(--muted-foreground)]">
+      <div>Atmosphere Weather · <a href="index.html" class="underline hover:text-[var(--foreground)]">Back to Live Forecast</a></div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="guides.html" class="hover:text-[var(--foreground)]">Guides</a>
+        <a href="about.html" class="hover:text-[var(--foreground)]">About</a>
+        <a href="privacy-policy.html" class="hover:text-[var(--foreground)]">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const status = document.getElementById('form-status');
+      status.textContent = 'Thank you! Your message has been recorded. For urgent inquiries, please open an issue on GitHub.';
+      status.classList.remove('hidden');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>

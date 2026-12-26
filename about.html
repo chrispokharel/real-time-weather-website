@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Atmosphere Weather</title>
+  <meta name="description" content="Learn about Atmosphere Weather, our mission, and the meteorological data sources powering our forecasts." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --background:#f8fafc; --card:#ffffff; --border:#e2e8f0; --foreground:#0f172a; --muted-foreground:#64748b; --primary:#0284c7; }
+    html.dark { --background:#0b1120; --card:#111827; --border:#1e293b; --foreground:#f1f5f9; --muted-foreground:#94a3b8; --primary:#38bdf8; }
+  </style>
+  <script>
+    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.classList.add('dark');
+  </script>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen flex flex-col">
+  <div class="max-w-3xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6 flex-1">
+    <nav aria-label="Primary navigation" class="flex flex-wrap items-center justify-between gap-3 text-xs text-[var(--muted-foreground)] pb-4 border-b border-[var(--border)]">
+      <div class="flex items-center gap-4">
+        <a href="index.html" class="hover:text-[var(--foreground)]">Forecast</a>
+        <a href="guides.html" class="hover:text-[var(--foreground)]">Weather Guides</a>
+        <a href="about.html" class="font-semibold text-[var(--foreground)]">About</a>
+        <a href="contact.html" class="hover:text-[var(--foreground)]">Contact</a>
+      </div>
+      <a href="privacy-policy.html" class="hover:text-[var(--foreground)]">Privacy Policy</a>
+    </nav>
+
+    <header class="space-y-2">
+      <h1 class="text-2xl sm:text-3xl font-semibold tracking-tight">About Atmosphere</h1>
+      <p class="text-sm text-[var(--muted-foreground)]">Fast, uncluttered, real-time weather and air quality forecasting for any city worldwide.</p>
+    </header>
+
+    <section class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-3 text-sm text-[var(--muted-foreground)] leading-relaxed">
+      <h2 class="text-base font-semibold text-[var(--foreground)]">Our Purpose</h2>
+      <p>
+        Atmosphere was built to deliver clear, immediate weather intelligence without slow page loads or cluttered interfaces. Whether you are checking hourly rain probabilities, tracking UV exposure, or monitoring PM2.5 air quality before heading outdoors, Atmosphere presents the key metrics in one responsive view.
+      </p>
+      <h2 class="text-base font-semibold text-[var(--foreground)] pt-2">Data Sources</h2>
+      <p>
+        Live weather forecasts, geocoding, and air quality measurements are sourced from <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer" class="text-[var(--primary)] underline">Open-Meteo</a>, which aggregates global and regional numerical weather prediction models from national meteorological services.
+      </p>
+    </section>
+  </div>
+
+  <footer class="border-t border-[var(--border)] mt-8 py-5 px-4 sm:px-6">
+    <div class="max-w-3xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[var(--muted-foreground)]">
+      <div>Atmosphere Weather · <a href="index.html" class="underline hover:text-[var(--foreground)]">Back to Live Forecast</a></div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="guides.html" class="hover:text-[var(--foreground)]">Guides</a>
+        <a href="privacy-policy.html" class="hover:text-[var(--foreground)]">Privacy Policy</a>
+        <a href="contact.html" class="hover:text-[var(--foreground)]">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

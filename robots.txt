@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chrispokharel.github.io/real-time-weather-website/sitemap.xml

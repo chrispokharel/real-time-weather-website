@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather, UV &amp; Air Quality Guides — Atmosphere</title>
+  <meta name="description" content="Learn how to read US AQI, PM2.5, UV Index, dew point, and barometric pressure to plan your day safely." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --background:#f8fafc; --card:#ffffff; --border:#e2e8f0; --foreground:#0f172a; --muted-foreground:#64748b; --primary:#0284c7; --secondary:#f1f5f9; }
+    html.dark { --background:#0b1120; --card:#111827; --border:#1e293b; --foreground:#f1f5f9; --muted-foreground:#94a3b8; --primary:#38bdf8; --secondary:#1e293b; }
+  </style>
+  <script>
+    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.classList.add('dark');
+  </script>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen flex flex-col">
+  <div class="max-w-4xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6 flex-1">
+    <nav aria-label="Primary navigation" class="flex flex-wrap items-center justify-between gap-3 text-xs text-[var(--muted-foreground)] pb-4 border-b border-[var(--border)]">
+      <div class="flex items-center gap-4">
+        <a href="index.html" class="hover:text-[var(--foreground)]">Forecast</a>
+        <a href="guides.html" class="font-semibold text-[var(--foreground)]">Weather Guides</a>
+        <a href="about.html" class="hover:text-[var(--foreground)]">About</a>
+        <a href="contact.html" class="hover:text-[var(--foreground)]">Contact</a>
+      </div>
+      <a href="privacy-policy.html" class="hover:text-[var(--foreground)]">Privacy Policy</a>
+    </nav>
+
+    <header class="space-y-2">
+      <h1 class="text-2xl sm:text-3xl font-semibold tracking-tight">Weather, UV &amp; Air Quality Guides</h1>
+      <p class="text-sm text-[var(--muted-foreground)]">Practical explanations of the atmospheric metrics shown on Atmosphere.</p>
+    </header>
+
+    <article class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-3">
+      <h2 class="text-lg font-semibold">1. Understanding US AQI &amp; PM2.5</h2>
+      <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+        The Air Quality Index (US AQI) translates pollutant concentrations—especially fine particulate matter (PM2.5, particles smaller than 2.5 micrometers)—into a 0–500 scale. PM2.5 is small enough to enter the bloodstream through the lungs, making it the most important daily air quality indicator for outdoor exercise and respiratory health.
+      </p>
+      <ul class="text-sm text-[var(--muted-foreground)] space-y-1.5 list-disc pl-5">
+        <li><strong class="text-[var(--foreground)]">0–50 (Good):</strong> Air quality is satisfactory and poses little or no risk.</li>
+        <li><strong class="text-[var(--foreground)]">51–100 (Moderate):</strong> Acceptable, though unusually sensitive individuals should reduce prolonged outdoor exertion.</li>
+        <li><strong class="text-[var(--foreground)]">101–150 (Unhealthy for Sensitive Groups):</strong> Children, older adults, and people with asthma or heart conditions should limit heavy outdoor activity.</li>
+        <li><strong class="text-[var(--foreground)]">151+ (Unhealthy):</strong> Everyone should consider moving strenuous activities indoors and wearing a well-fitted N95/KN95 mask if commuting in heavy haze.</li>
+      </ul>
+    </article>
+
+    <article class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-3">
+      <h2 class="text-lg font-semibold">2. UV Index &amp; Sun Protection</h2>
+      <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+        The Ultraviolet (UV) Index measures the strength of sunburn-producing UV radiation at solar noon. High-altitude cities and clear-sky days experience significantly higher UV levels even when air temperatures feel cool.
+      </p>
+      <ul class="text-sm text-[var(--muted-foreground)] space-y-1.5 list-disc pl-5">
+        <li><strong class="text-[var(--foreground)]">0–2 (Low):</strong> Minimal protection needed for short outdoor stays.</li>
+        <li><strong class="text-[var(--foreground)]">3–5 (Moderate):</strong> Apply broad-spectrum SPF 30+ sunscreen and wear sunglasses near midday.</li>
+        <li><strong class="text-[var(--foreground)]">6–7 (High):</strong> Seek shade between 10:00 AM and 4:00 PM, wear a hat, and reapply sunscreen every two hours.</li>
+        <li><strong class="text-[var(--foreground)]">8+ (Very High / Extreme):</strong> Unprotected skin can burn quickly; minimize direct midday sun exposure.</li>
+      </ul>
+    </article>
+
+    <article class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-3">
+      <h2 class="text-lg font-semibold">3. Dew Point vs. Relative Humidity</h2>
+      <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+        While relative humidity changes throughout the day as temperature rises and falls, the <strong class="text-[var(--foreground)]">dew point</strong> is a direct measure of how much moisture is in the air. A dew point below 10°C (50°F) feels crisp and dry; 16–20°C (60–68°F) feels noticeably sticky; and above 21°C (70°F) feels oppressive because sweat evaporates much more slowly.
+      </p>
+    </article>
+
+    <article class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-3">
+      <h2 class="text-lg font-semibold">4. Barometric Pressure Trends</h2>
+      <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+        Surface air pressure (measured in hPa or millibars) helps anticipate short-term weather shifts. Rising pressure generally signals clearing skies and stable conditions, whereas a rapid drop in pressure often precedes approaching storm fronts, gusty winds, and precipitation.
+      </p>
+    </article>
+  </div>
+
+  <footer class="border-t border-[var(--border)] mt-8 py-5 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[var(--muted-foreground)]">
+      <div>Atmosphere Weather · <a href="index.html" class="underline hover:text-[var(--foreground)]">Back to Live Forecast</a></div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="about.html" class="hover:text-[var(--foreground)]">About</a>
+        <a href="privacy-policy.html" class="hover:text-[var(--foreground)]">Privacy Policy</a>
+        <a href="contact.html" class="hover:text-[var(--foreground)]">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
